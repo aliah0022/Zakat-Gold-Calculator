@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for night mode -->
+    <style name="Base.Theme.ZakatGoldCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="colorPrimaryVariant">@color/dark_primaryDark</item>
+        <item name="colorOnPrimary">@color/dark_text</item>
+
+        <!-- Background and text colors for night -->
+        <item name="android:colorBackground">#191919</item> <!-- dark bluish background -->
+        <item name="colorSurface">#1B3A2E</item> <!-- slightly lighter surface -->
+        <item name="colorOnSurface">@color/white</item> <!-- text on surface -->
+    </style>
+
+    <!-- Main app theme for night mode -->
+    <style name="Theme.ZakatGoldCalculator" parent="Base.Theme.ZakatGoldCalculator" />
+</resources>

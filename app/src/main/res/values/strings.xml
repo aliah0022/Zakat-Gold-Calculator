@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Zakat Gold Calculator</string>
+    <string name="copyright">Copyright © 2025 Aliah</string>
+    <string name="about_text">"This is a simple demo application to demonstrate the use of Zakat Calculator in Android Mobile Application. Zakat Gold Calculator App
+calculate net gold weight, zakat payable and total zakat easily."</string>
+    <string name="information">"Name: Nur Aliah Izzati binti Borhanudin \n""Matric No: 2023870804\n""Group: RCDCS2405B\n""Programme Code: CDCS240"</string>
+</resources>
